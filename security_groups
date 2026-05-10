@@ -1,0 +1,16 @@
+What is a Security Group?
+   In AWS, a security group acts like a virtual firewall for your EC2 instance or application.
+
+   It Controls:
+   
+   Inbound Traffic/rule: (Incoming requests to your application):
+   Example: 
+       When a client sends a request to your microservice application, AWS first checks the inbound rules of the Security Group.
+       If the port is allowed, the request reaches the application.
+       custom TCP, 8080, anywhere IPv4, 0.0.0.0/0
+
+   Outbound Traffic/rule: (Requests going out from your application):
+   Example: 
+       One Microservice application is deployed in AWS account A another microservice is deployed in AWS account B.
+       If application A wants to call application B, then outbound traffic must be allowed.
+        custom TCP, 8080, anywhere IPv4, 0.0.0.0/0
